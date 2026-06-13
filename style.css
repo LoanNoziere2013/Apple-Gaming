@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    background: #dd2d4a;
+    font-family: 'Ubuntu', sans-serif;
+    color: #f1faee;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 10vh;
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+    font-size: 2.5rem;
+    font-weight: bolder;
+    animation-name: fadeIn;
+    animation-duration: .5s;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;    
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+.navbar ul li a {
+    text-decoration: none;
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #f1faee;
+    transition: all 0.2s ease;
+}
+
+.navbar ul li a:hover {
+    color: #fdf0d5;
+}
+
+.get-started {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #f1faee;
+    color: #dd2d4a;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    border-style: hidden;
+    cursor: pointer;
+}
+
+.get-started:hover {
+    background: #fdf0d5;
+    color: #dd2d4a;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 90vh;
+    margin-bottom: 20px;
+}
+
+.hero .left-column h1 {
+    font-size: 3rem;
+    margin-bottom: 30px;
+}
+
+.hero .left-column p {
+    font-size: 1.25rem;
+    color: #fdf0d5;
+    font-style: italic;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.explore {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #f1faee;
+    color: #dd2d4a;
+    font-size: 1.25rem;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    border-style: hidden;
+    cursor: pointer;
+}
+
+.explore:hover {
+    background: #fdf0d5;
+    color: #dd2d4a;
+}
+
+.explore wa-icon {
+    margin-left: 10px;
+    transition: all 0.2s ease;
+    background-color: transparent;
+    color: #dd2d4a;
+}
+
+.hero .right-column img {
+    width: 600px;
+    height: auto;
+    animation-name: fadeIn;
+    animation-duration: 1s;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.hero .right-column img:hover {
+    transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    from { transform: translateY(20px); }
+    from { transform: scale(.75); }
+    to { opacity: 1; }
+    to { transform: translateY(0); }
+    to { transform: scale(1); }
+}
+
+.options {
+    background-color: #f1faee;
+    height: 25vh;
+    align-items: center;}
+
+.options ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100%;
+    background-color: transparent;
+}
+
+.options li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    background: transparent;
+    color: #dd2d4a;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.options li:hover {
+    text-decoration: underline;
+    transform: scale(1.1);
+}
+
+.options wa-icon {
+    font-size: 3rem;
+    transition: all 0.2s ease;
+    background-color: transparent;
+    color: #dd2d4a;
+}
+
+.footer {   
+    background-color: #f1faee;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #dd2d4a;
+}   
+.footer p {
+    font-size: 1rem;
+    font-weight: bold;
+    background-color: transparent;
+    color: #dd2d4a;
+}
